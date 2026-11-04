@@ -991,6 +991,7 @@ odm/lib64/libSnpeCpu.so;FIX_SONAME
 odm/lib64/libSnpeGpu.so;FIX_SONAME
 odm/lib64/libSnpeHtpPrepare.so
 odm/lib64/libSnpeHtpV73Stub.so
+odm/lib64/libssd_det.so
 odm/lib64/libSuperRaw.so
 odm/lib64/libSuperTextWrapper.so
 odm/lib64/libUpScale.so
