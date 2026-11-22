@@ -28,3 +28,19 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=CPH2661 \
     SystemDevice=OP5E93L1 \
     SystemName=CPH2661
+
+# LunarisAOSP Flags
+WITH_BCR := true
+WITH_GMS := true
+WITH_GMS_COMMS_SUITE := false
+TARGET_CUSTOM_UDFPS := true
+TARGET_BOOT_ANIMATION_RES := 1080
+TARGET_SUPPORTED_REFRESH_RATES := 60,90,120
+TORCH_STR_SUPPORTED := true
+BYPASS_CHARGE_SUPPORTED := true
+BYPASS_CHARGE_TOGGLE_PATH := /sys/class/oplus_chg/battery/mmi_charging_enable
+HBM_SUPPORTED := true
+HBM_NODE := /sys/class/backlight/panel0-backlight/hbm_mode
+TARGET_ENABLE_BLUR := true
+PRODUCT_SYSTEM_PROPERTIES += \
+    ro.surface_flinger.supports_background_blur=1
